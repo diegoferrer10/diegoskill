@@ -1,0 +1,49 @@
+LICENCIA DE USO INTERNO EXCLUSIVO — CEROUNO.DO
+Copyright (c) 2026 Diego Ferrer / cerouno.do. Todos los derechos reservados.
+
+1. ALCANCE Y TITULARIDAD
+Esta licencia regula el acceso, copia, instalación y uso del repositorio
+"diego-ferrer-skill", incluyendo su estructura organizativa, documentación
+(archivos README y guías), scripts de instalación, configuraciones y curación
+de recursos (en adelante, el "Repositorio").
+
+2. USO AUTORIZADO (EXCLUSIVO PARA EMPLEADOS DE CEROUNO.DO)
+Se concede una licencia limitada, revocable, no exclusiva e intransferible
+únicamente a los empleados y colaboradores activos y autorizados de cerouno.do
+(con cuenta corporativa @cerouno.do o autorización expresa de la organización)
+para:
+  a) Clonar, descargar e instalar el Repositorio en sus equipos de trabajo.
+  b) Utilizar las skills, guías y herramientas incluidas exclusivamente en el
+     marco de proyectos, tareas y operaciones internas o de clientes de
+     cerouno.do.
+  c) Proponer mejoras internas mediante Pull Requests dentro de la organización.
+
+3. RESTRICCIONES
+Queda estrictamente prohibido:
+  a) Distribuir, publicar, compartir, revender o poner a disposición de
+     terceros ajenos a cerouno.do este Repositorio, total o parcialmente, sin
+     autorización escrita previa de Diego Ferrer o la dirección de cerouno.do.
+  b) Hacer público el Repositorio o subir copias a repositorios públicos o
+     cuentas personales externas sin permiso.
+  c) Eliminar o alterar los avisos de derechos de autor, esta licencia o los
+     avisos de licencias de terceros.
+  d) Continuar utilizando el Repositorio una vez finalizada la relación laboral
+     o contractual con cerouno.do.
+
+4. COMPONENTES DE TERCEROS
+Este Repositorio integra y reorganiza skills y herramientas provenientes de
+proyectos de código abierto de terceros. Dichos componentes conservan sus
+respectivos derechos de autor y licencias originales (Apache 2.0 y MIT), las
+cuales se detallan en el archivo THIRD_PARTY_LICENSES.md. Nada en esta licencia
+restringe los derechos que las licencias de código abierto originales otorgan
+respecto al código fuente original obtenido directamente de sus repositorios
+upstream.
+
+5. EXCLUSIÓN DE GARANTÍAS
+El Repositorio se proporciona "TAL CUAL" ("AS IS"), sin garantías de ningún
+tipo, expresas o implícitas. En ningún caso Diego Ferrer ni cerouno.do serán
+responsables por daños directos o indirectos derivados de su uso.
+
+6. CONTACTO
+Para consultas sobre permisos, acceso o contribuciones internas, contactar a
+Diego Ferrer o al equipo de ingeniería en cerouno.do.
